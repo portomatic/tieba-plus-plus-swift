@@ -86,7 +86,7 @@ jobs:
 
   core-tests:
     name: Core tests
-    runs-on: macos-15
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v5
       - name: Select Xcode
@@ -139,7 +139,7 @@ jobs:
 
   app-tests:
     name: iOS app tests
-    runs-on: macos-15
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v5
       - name: Select Xcode
