@@ -23,7 +23,7 @@ concurrency:
 jobs:
   source-publication-tooling:
     name: App source publication tooling
-    runs-on: ubuntu-latest
+    runs-on: "t5host-1543caaf448974c280ad-parked"
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - name: Test failure diagnostic reporting
@@ -58,7 +58,7 @@ jobs:
     name: App source validation
     # A tag intentionally retains the previous source until its release asset exists.
     if: ${{ github.ref_type != 'tag' }}
-    runs-on: ubuntu-latest
+    runs-on: "t5host-1543caaf448974c280ad-parked"
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - name: Validate source metadata
@@ -86,7 +86,7 @@ jobs:
 
   core-tests:
     name: Core tests
-    runs-on: macos-15
+    runs-on: "t5host-1543caaf448974c280ad-parked"
     steps:
       - uses: actions/checkout@v5
       - name: Select Xcode
@@ -139,7 +139,7 @@ jobs:
 
   app-tests:
     name: iOS app tests
-    runs-on: macos-15
+    runs-on: "t5host-1543caaf448974c280ad-0"
     steps:
       - uses: actions/checkout@v5
       - name: Select Xcode
